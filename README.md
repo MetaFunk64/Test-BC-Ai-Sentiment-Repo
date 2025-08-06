@@ -2,6 +2,26 @@
 
 Survey data from 1,001 British Columbians on artificial intelligence.
 
+## 🎭 NEW: Extreme Voices Visualization
+
+**Interactive animated visualization of the most emotionally charged responses!**
+
+🔥 **[View Live Demo](extreme_voices_dashboard.html)** | 🎨 **[Response Showcase](extreme_voices_showcase.html)**
+
+- **1,035 extreme responses** identified from passionate BC voices
+- **Real-time filtering** by demographics, emotion, and question type  
+- **Animated bubble charts** showing emotional intensity patterns
+- **Featured response cards** with full participant context
+
+**Quick Start:**
+```bash
+pip install -r requirements.txt
+python3 extreme_voices_visualization.py
+# Open browser to http://127.0.0.1:8050
+```
+
+[📖 Full Documentation](EXTREME_VOICES_README.md)
+
 ## What's In The Box
 
 ### The Dataset 
@@ -35,6 +55,9 @@ open "Hackathon round 3 with demos[48].csv"
 ### 2. Key Data Files
 - `Hackathon round 3 with demos[48].csv` - Main survey dataset (1,001 responses)
 - `BC_AI_Survey_Updated[5].docx` - Survey methodology and question details
+- `extreme_voices_visualization.py` - Interactive web app for extreme responses
+- `extreme_voices_dashboard.html` - Static interactive dashboard
+- `extreme_voices_showcase.html` - Featured extreme responses showcase
 
 ### 3. Data Structure At-A-Glance
 ```
@@ -98,10 +121,21 @@ sentiment_cols <- bc_survey %>%
 ```
 vanai-hackathon-003/
 ├── README.md                              # This guide
+├── EXTREME_VOICES_README.md               # Extreme voices visualization docs
 ├── LICENSE                                # Open source license
+├── requirements.txt                       # Python dependencies
 ├── Hackathon round 3 with demos[48].csv   # Main dataset (1,001 responses)
 ├── BC_AI_Survey_Updated[5].docx           # Survey methodology
-└── .gitignore                             # Keeps personal work private
+├── .gitignore                             # Keeps personal work private
+│
+├── 🎭 Extreme Voices Visualization/
+├── extreme_voices_visualization.py        # Interactive web app (Dash)
+├── refined_extreme_analyzer.py           # Core analysis engine
+├── create_static_visualization.py        # Static HTML generator
+├── extreme_voices_dashboard.html         # Interactive dashboard
+├── extreme_voices_showcase.html          # Response showcase
+├── refined_extreme_responses.json        # Processed extreme data
+└── explore-data-starter.py               # Original data exploration
 ```
 
 ## License & Usage
